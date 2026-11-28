@@ -1,6 +1,6 @@
 # Dhruv Kashiv — Developer Portfolio
 
-A responsive React portfolio for Dhruv Kashiv. The content follows the six portfolio sections in **S&AI Project Portfolio Guidelines**: About, Skills, S&AI open-source contributions, Projects, Education and achievements, and Contact.
+A responsive React portfolio for Dhruv Kashiv, a BTech CSE student and content creator. The content follows the six portfolio sections in **S&AI Project Portfolio Guidelines**: About, Skills, S&AI open-source contributions, Projects, Education and achievements, and Contact.
 
 ## Run locally
 

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
-import { ArrowDown, ArrowDownRight, ArrowRight, ArrowUpRight, BookOpen, Check, ChevronLeft, ChevronRight, ExternalLink, Github, GraduationCap, Mail, Menu, MoveUpRight, Sparkles, X } from 'lucide-react'
+import { ArrowDown, ArrowDownRight, ArrowRight, ArrowUpRight, BookOpen, Check, ChevronLeft, ChevronRight, ExternalLink, Github, GraduationCap, Instagram, Mail, Menu, MoveUpRight, Sparkles, X } from 'lucide-react'
 import { contributions, links, projects, skillGroups } from './data.js'
 
 const ease = [0.22, 1, 0.36, 1]
@@ -53,14 +53,14 @@ function SectionHeading({ eyebrow, title, children, index }) {
 }
 
 function Hero() {
-  const roles = ['Software Engineering Student', 'Frontend Developer', 'Video Editor', 'Content Creator']
+  const roles = ['BTech CSE Student', 'Content Creator', 'Video Editor', 'Frontend Developer']
   return <section className="hero" id="top" aria-labelledby="hero-title">
     <div className="hero-topline"><span><span className="status-dot" /> OPEN TO LEARNING & COLLABORATION</span><span>PUNE, INDIA · 2026—27</span></div>
     <div className="hero-main">
       <div className="hero-copy">
-        <p className="eyebrow hero-intro">SOFTWARE ENGINEERING STUDENT <span>·</span> CREATIVE TECHNOLOGIST</p>
+        <p className="eyebrow hero-intro">BTECH CSE STUDENT <span>·</span> CONTENT CREATOR</p>
         <h1 id="hero-title">Building things.<br />Learning <em>constantly.</em><br />Creating with purpose.</h1>
-        <p className="hero-description">I’m Dhruv Kashiv, a first-year Software Engineering student exploring useful software, AI-powered products, open source and creative technology.</p>
+        <p className="hero-description">I’m Dhruv Kashiv, pursuing BTech CSE at Newton School of Technology. I create content and edit videos alongside exploring frontend development, AI-powered products, open source and creative technology.</p>
         <div className="role-strip" aria-label="Roles"><span className="role-live" aria-hidden="true" />{roles.map((role, i) => <span className="role-item" key={role}>{role}{i !== roles.length - 1 && <b>·</b>}</span>)}</div>
         <div className="hero-actions"><a className="button button-dark" href="#projects">Explore my work <ArrowDownRight size={16} /></a><a className="text-link" href={links.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={15} /></a><a className="text-link" href={links.email}>Contact me <ArrowUpRight size={15} /></a></div>
       </div>
@@ -85,9 +85,10 @@ function About() {
   return <section id="about" className="section about-section">
     <SectionHeading index="01" eyebrow="A little about me" title={<>Curiosity, with<br /><em>a place to go.</em></>} />
     <Reveal className="about-body"><div className="about-mark"><Sparkles size={19} /><span>01—04<br />ABOUT</span></div><div className="about-text">
-      <p className="lead-paragraph">I’m a first-year Software Engineering student at Newton School of Technology, ADYPU Pune, for the 2026–27 academic year. I’m interested in building useful software and exploring AI-powered applications, especially through frontend development, research and problem-solving. Projects, hackathons and open-source contributions are where I’m learning to turn those interests into practice as I work toward software engineering internships. Over time, I hope to grow into a strong software engineer who makes thoughtful, useful things.</p>
-      <div className="about-foot"><span>FOCUSED ON</span><div><span>Frontend</span><span>AI applications</span><span>Open source</span><span>Creative technology</span></div></div>
+      <p className="lead-paragraph">I’m pursuing a BTech in Computer Science and Engineering at Newton School of Technology, ADYPU Pune, during the 2026–27 academic year. Alongside my studies, I’m a content creator and video editor who enjoys shaping ideas into clear, engaging stories. I’m exploring frontend development, AI applications, research and open source through projects, teamwork and hackathons. I’m looking to build experience through software engineering internships while growing as a thoughtful technologist and creator.</p>
+      <div className="about-foot"><span>WHAT I’M EXPLORING</span><div><span>Frontend</span><span>AI applications</span><span>Open source</span><span>Content creation</span><span>Video editing</span></div></div>
     </div></Reveal>
+    <Reveal className="creator-note"><div className="creator-index"><span>CREATIVE PRACTICE</span><span>02 / 04</span></div><div className="creator-copy"><span className="eyebrow">BEYOND THE CODE</span><h3>Stories, in <em>motion.</em></h3><p>Content creation gives me a creative lane alongside CSE. Through video editing, I explore pacing, visuals and story—and how a clear idea can connect with people.</p><div className="creator-tags"><span>CONTENT CREATION</span><span>VIDEO EDITING</span><span>VISUAL STORYTELLING</span></div></div><div className="creator-social">{links.instagram ? <a href={links.instagram} target="_blank" rel="noreferrer"><Instagram size={16} /> FIND ME ON INSTAGRAM <ArrowUpRight size={14} /></a> : <span><Instagram size={16} /> INSTAGRAM PROFILE</span>}</div></Reveal>
   </section>
 }
 
@@ -179,7 +180,7 @@ function Achievements() {
   const [showCertificate, setShowCertificate] = useState(false)
   return <section className="section education-section" id="education">
     <SectionHeading index="05" eyebrow="Education & milestones" title={<>Learning in<br /><em>good company.</em></>} />
-    <div className="edu-layout"><div className="education-card"><div className="edu-icon"><GraduationCap /></div><span className="eyebrow">2026—27 · FIRST YEAR</span><h3>Newton School<br />of Technology</h3><p>Software Engineering<br />ADYPU Pune</p><div className="edu-footer"><span>EXPECTED GRADUATION</span><strong>2030</strong></div></div>
+    <div className="edu-layout"><div className="education-card"><div className="edu-icon"><GraduationCap /></div><span className="eyebrow">2026—27 · FIRST YEAR</span><h3>Newton School<br />of Technology</h3><p>BTech Computer Science &amp; Engineering<br />ADYPU Pune</p><div className="edu-footer"><span>EXPECTED GRADUATION</span><strong>2030</strong></div></div>
       <div className="timeline"><div className="timeline-heading"><span className="eyebrow">MILESTONES</span><span>PARTICIPATION & CONTRIBUTION</span></div>
         <article className="timeline-item"><div className="timeline-marker"><Sparkles size={16} /></div><div className="timeline-date">24—25 OCT<br />2026</div><div className="timeline-copy"><span className="eyebrow">HACKTOBERFEST · MLH + DEV</span><h3>Open-source participant</h3><p>Contributed across ten S&AI public-apis pull requests during Hacktoberfest.</p><button className="timeline-link" onClick={() => setShowCertificate(true)}>View certificate <ArrowUpRight size={14} /></button></div></article>
         <article className="timeline-item"><div className="timeline-marker"><BookOpen size={16} /></div><div className="timeline-date">SEP<br />2026</div><div className="timeline-copy"><span className="eyebrow">SMART INDIA HACKATHON</span><h3>UrbanPulse AI</h3><p>Participated in the team project through research and frontend development.</p><a className="timeline-link" href="https://github.com/nitishsingllla-ai/urbanpulse-ai" target="_blank" rel="noreferrer">See project proof <ArrowUpRight size={14} /></a></div></article>
@@ -190,7 +191,7 @@ function Achievements() {
 }
 
 function Contact() {
-  return <section className="contact-section" id="contact"><div className="contact-grain absolute pointer-events-none" aria-hidden="true" /><div className="contact-top"><span className="eyebrow">06 / KEEP IN TOUCH</span><span>ALWAYS LEARNING. ALWAYS BUILDING.</span></div><div className="contact-main"><p className="eyebrow">HAVE A GOOD THING IN MIND?</p><h2>Let’s make<br /><em>something matter.</em></h2><a className="contact-email" href={links.email}>dhruvkashiv2401@gmail.com <ArrowUpRight /></a></div><div className="contact-bottom"><div className="social-links"><a href={links.github} target="_blank" rel="noreferrer"><Github size={15} /> GitHub <ArrowUpRight size={13} /></a><a href={links.linkedin} target="_blank" rel="noreferrer"><MoveUpRight size={15} /> LinkedIn <ArrowUpRight size={13} /></a><a href={links.email}><Mail size={15} /> Email <ArrowUpRight size={13} /></a></div><span>© 2026 · Dhruv Kashiv</span></div><div className="contact-watermark" aria-hidden="true">DK</div></section>
+  return <section className="contact-section" id="contact"><div className="contact-grain absolute pointer-events-none" aria-hidden="true" /><div className="contact-top"><span className="eyebrow">06 / KEEP IN TOUCH</span><span>ALWAYS LEARNING. ALWAYS BUILDING.</span></div><div className="contact-main"><p className="eyebrow">HAVE A GOOD THING IN MIND?</p><h2>Let’s make<br /><em>something matter.</em></h2><a className="contact-email" href={links.email}>dhruvkashiv2401@gmail.com <ArrowUpRight /></a></div><div className="contact-bottom"><div className="social-links"><a href={links.github} target="_blank" rel="noreferrer"><Github size={15} /> GitHub <ArrowUpRight size={13} /></a><a href={links.linkedin} target="_blank" rel="noreferrer"><MoveUpRight size={15} /> LinkedIn <ArrowUpRight size={13} /></a>{links.instagram && <a href={links.instagram} target="_blank" rel="noreferrer"><Instagram size={15} /> Instagram <ArrowUpRight size={13} /></a>}<a href={links.email}><Mail size={15} /> Email <ArrowUpRight size={13} /></a></div><span>© 2026 · Dhruv Kashiv</span></div><div className="contact-watermark" aria-hidden="true">DK</div></section>
 }
 
 export default function App() {

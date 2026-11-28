@@ -1,6 +1,7 @@
 export const links = {
   github: 'https://github.com/dhruvkashiv',
   linkedin: 'https://www.linkedin.com/in/dhruv-kashiv-a244b9373/',
+  instagram: 'https://www.instagram.com/visuals.by.dhruv_/',
   email: 'mailto:dhruvkashiv2401@gmail.com',
   emailText: 'dhruvkashiv2401@gmail.com',
 }
@@ -66,10 +67,10 @@ export const skillGroups = [
   ] },
   { title: 'Tools & platforms', items: [
     ['Git', 'https://github.com/S-AI-Projects/public-apis/pull/80'], ['GitHub', 'https://github.com/dhruvkashiv'],
-    ['VS Code', 'https://github.com/dhruvkashiv/Team-4pi'], ['Adobe Premiere Pro', 'https://github.com/dhruvkashiv'],
+    ['VS Code', 'https://github.com/dhruvkashiv/Team-4pi'], ['Adobe Premiere Pro', links.instagram],
   ] },
   { title: 'Practice', items: [
     ['Research', 'https://github.com/nitishsingllla-ai/urbanpulse-ai'], ['Documentation', 'https://github.com/S-AI-Projects/public-apis/pull/89'],
-    ['UI design', 'https://github.com/dhruvkashiv/Team-4pi'], ['Video editing', 'https://github.com/dhruvkashiv'],
+    ['UI design', 'https://github.com/dhruvkashiv/Team-4pi'], ['Video editing', links.instagram], ['Content creation', links.instagram],
   ] },
 ]
